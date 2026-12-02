@@ -1,0 +1,15 @@
+{
+  "name": "geonode",
+  "description": "Geonode plugins for Claude Code",
+  "owner": {
+    "name": "Geonode",
+    "url": "https://geonode.com"
+  },
+  "plugins": [
+    {
+      "name": "geonode",
+      "source": "./",
+      "description": "Geonode MCP server and web data skills: scrape a page, extract a dataset, research the web."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "geonode",
+  "displayName": "Geonode",
+  "version": "1.0.0",
+  "description": "Web data for AI agents. Connects the Geonode MCP server and adds skills to save pages as Markdown, extract CSV or JSON datasets and research questions with citations.",
+  "author": {
+    "name": "Geonode",
+    "url": "https://geonode.com"
+  },
+  "homepage": "https://geonode.com",
+  "repository": "https://github.com/geonodecom/skills",
+  "license": "MIT",
+  "keywords": ["web-scraping", "web-data", "markdown", "search", "research"],
+  "documentationUrl": "https://docs.geonode.com",
+  "supportUrl": "https://geonode.com/contact",
+  "privacyPolicyUrl": "https://geonode.com/privacy-policy",
+  "termsOfServiceUrl": "https://geonode.com/terms-and-conditions"
+}
