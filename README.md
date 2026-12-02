@@ -12,9 +12,11 @@ Three skills that teach your agent how to get useful web data with Geonode.
 
 ## What is inside
 
-This repository is a Claude Code plugin named `geonode`. It contains:
+The skills are plain Markdown files. They work in any agent that reads `SKILL.md` skills, such as Codex and Claude Code.
 
-- the three skills above, as Markdown instructions for your agent;
+For Claude Code, this repository is also a plugin named `geonode`. It installs:
+
+- the three skills above;
 - one remote MCP server, `geonode`, at `https://mcp.geonode.com/mcp`, the hosted Geonode MCP Server.
 
 The plugin runs no local code: no scripts, hooks or packages.
