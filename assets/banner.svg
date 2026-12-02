@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-<title id="title">Agent setup guide × Geonode</title>
-<desc id="description">An illustrated web-data workbench: a stack of browser pages plugs into a yellow Geonode module, a looping cable connects to Agent setup guide, and useful output emerges on the other side.</desc>
+<title id="title">Geonode web data skills</title>
+<desc id="description">An illustrated web-data workbench: a stack of browser pages plugs into a yellow Geonode module, a looping cable carries the data on to an AI agent, and structured output emerges on the other side.</desc>
 <defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#26263A" opacity=".09"/></pattern></defs>
 <rect width="1200" height="360" rx="18" fill="#F8F5ED"/>
 <rect width="1200" height="360" rx="18" fill="url(#dots)"/>

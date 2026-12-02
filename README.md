@@ -10,39 +10,53 @@ Three skills that teach your agent how to get useful web data with Geonode.
 | [extract-dataset](skills/extract-dataset/SKILL.md) | Turns pages into a CSV or JSON dataset. | “Extract names, prices and currencies from these product URLs.” |
 | [research-web](skills/research-web/SKILL.md) | Answers a question using web sources. | “Compare these products’ pricing and shipping, with citations.” |
 
-## Install
+## What is inside
 
-Clone this repository:
+The skills are plain Markdown files. They work in any agent that reads `SKILL.md` skills, such as Codex and Claude Code.
+
+For Claude Code, this repository is also a plugin named `geonode`. It installs:
+
+- the three skills above;
+- one remote MCP server, `geonode`, at `https://mcp.geonode.com/mcp`, the hosted Geonode MCP Server.
+
+The plugin runs no local code: no scripts, hooks or packages.
+
+## Install in Claude Code
+
+```sh
+/plugin marketplace add geonodecom/skills
+/plugin install geonode@geonode
+```
+
+Open a new session and run `/mcp` to sign in to the `geonode` server with your Geonode account. Then ask in plain words, or use `/geonode:scrape-page`, `/geonode:extract-dataset` or `/geonode:research-web`. Include the URL or question in your request.
+
+Without signing in, the server offers limited page extraction only. Sign in to use search and the other operations included in your plan. [Try Geonode for free](https://app.geonode.com/signup).
+
+## Use in Claude
+
+The same server works in Claude as a custom connector. Add a connector with the URL `https://mcp.geonode.com/mcp` and sign in with your Geonode account when Claude asks.
+
+## Install in Codex
+
+Clone this repository and copy the skills into your Codex skills directory. These commands leave existing files in place; move an older copy aside before installing an update.
 
 ```sh
 git clone https://github.com/geonodecom/skills.git geonode-skills
 cd geonode-skills
-```
-
-Copy the skills into your agent’s skills directory. These commands leave existing files in place; move an older copy aside before installing an update.
-
-**Codex**
-
-```sh
 mkdir -p "$HOME/.agents/skills"
 cp -Rn skills/* "$HOME/.agents/skills/"
 ```
 
-**Claude Code**
-
-```sh
-mkdir -p "$HOME/.claude/skills"
-cp -Rn skills/* "$HOME/.claude/skills/"
-```
-
-Open a new session. Invoke `$scrape-page`, `$extract-dataset` or `$research-web` in Codex; use `/scrape-page`, `/extract-dataset` or `/research-web` in Claude Code. Include the URL or question in your request.
+Open a new session and invoke `$scrape-page`, `$extract-dataset` or `$research-web`. Connect Geonode through an existing [Geonode MCP connection](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview) or the [Geonode CLI](https://github.com/geonodecom/cli); there is no additional runtime to install.
 
 If you installed the earlier `geonode-web-data` skill, remove that old installed folder once you switch to these three.
 
-## Connect Geonode
+## What is sent and where
 
-Use an existing [Geonode MCP connection](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview), or the [Geonode CLI](https://github.com/geonodecom/cli). The skills use those tools; there is no additional runtime to install.
+The plugin sends data only to `https://mcp.geonode.com/mcp`. It sends the page URLs and search queries that you ask for, with the requested options such as output format. After you sign in, requests run under your Geonode account. Geonode then fetches the requested pages from their websites and returns the content.
 
-MCP supports [limited page extraction without an API key](https://docs.geonode.com/docs/scraper-api/guides/mcp/01_use-without-an-api-key). Account-backed requests need a Geonode API key. Your agent does the field extraction and research reasoning using the returned content.
+Your agent does the field extraction, summaries and research reasoning using the returned content. Files such as Markdown, CSV or JSON are written on your machine only when you ask for them.
+
+See the [Geonode privacy policy](https://geonode.com/privacy-policy). Questions: [contact Geonode](https://geonode.com/contact).
 
 [API documentation](https://docs.geonode.com/docs/scraper-api) · [Support](https://geonode.com/contact) · [MIT license](LICENSE)
