@@ -9,7 +9,7 @@ Turn the requested pages into rows with consistent fields and a source URL for e
 
 ## Get the right content
 
-Use the user's Geonode MCP connection or `gscraper` CLI. Inspect available tool schemas/help before calling extraction or batch operations. For a known URL list, extract those URLs; use map or a bounded crawl only when discovering pages is part of the request. Wait for background jobs to finish before reading their results.
+Use the user's Geonode MCP connection or `gscraper` CLI. Inspect available tool schemas/help before calling extraction or batch operations. A single-page MCP call looks like `extract` with `{"extract_request": {"url": "https://example.com", "formats": ["markdown"]}}`: an object nested under `extract_request`, not a top-level `url` and not a JSON string. Markdown is usually much shorter than HTML; request `html` only when you need the page markup. For a known URL list, extract those URLs; use map or a bounded crawl only when discovering pages is part of the request. Wait for background jobs to finish before reading their results.
 
 If no connection is configured, use the [Geonode setup guide](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview). Anonymous MCP offers limited single-page extraction; larger jobs may need account access.
 
