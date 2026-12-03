@@ -9,7 +9,7 @@ Turn the requested URL into a readable Markdown file with its source URL.
 
 ## Fetch
 
-Use the user's existing Geonode connection. With MCP, inspect the available `extract` tool schema, request Markdown and use synchronous extraction for a single page. The request is normally nested under `extract_request`. With the CLI:
+Use the user's existing Geonode connection. With MCP, inspect the available `extract` tool schema and use synchronous extraction for a single page. The request is normally nested under `extract_request`. Request Markdown with `formats: ["markdown"]` (a list); without it the tool returns only HTML, and a `format` key is ignored. Content is under `data.markdown`. With the CLI:
 
 ```sh
 gscraper extract "https://example.com" --format markdown --json
