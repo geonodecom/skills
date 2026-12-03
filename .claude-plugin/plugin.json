@@ -1,7 +1,7 @@
 {
   "name": "geonode",
   "displayName": "Geonode",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Web data for AI agents. Connects the Geonode MCP server and adds skills to save pages as Markdown, extract CSV or JSON datasets and research questions with citations.",
   "author": {
     "name": "Geonode",

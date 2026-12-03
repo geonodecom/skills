@@ -11,7 +11,7 @@ Answer the user's question with evidence from pages you actually read.
 
 Use supplied URLs first. If discovery is needed, use an available search tool or authenticated Geonode search. Prefer primary sources and check dates for claims that can change. Anonymous Geonode MCP provides extraction, not search; if discovery is unavailable, ask for URLs or explain the limited scope.
 
-Read selected pages through the user's Geonode MCP connection or `gscraper` CLI, inspecting tool schemas/help as needed. If no connection is configured, use the [Geonode setup guide](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview). Check for tool errors and unusable page content before treating a source as evidence.
+Read selected pages through the user's Geonode MCP connection or `gscraper` CLI, inspecting tool schemas/help as needed. With MCP, call `extract` with `{"extract_request": {"url": "https://example.com", "formats": ["markdown"]}}`; without `formats` it returns only HTML. If no connection is configured, use the [Geonode setup guide](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview). Check for tool errors and unusable page content before treating a source as evidence.
 
 ## Build the answer
 

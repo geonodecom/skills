@@ -30,7 +30,7 @@ The plugin runs no local code: no scripts, hooks or packages.
 
 Open a new session, run `/mcp`, select `plugin:geonode:geonode` and choose **Authenticate** to sign in with your Geonode account. The server shows as connected before you sign in, but only limited anonymous extraction works until you do. Then ask in plain words, or use `/geonode:scrape-page`, `/geonode:extract-dataset` or `/geonode:research-web`. Include the URL or question in your request.
 
-Without signing in, the server offers limited page extraction only. Sign in to use search and the other operations included in your plan. [Try Geonode for free](https://app.geonode.com/signup).
+Sign in to use search and the other operations included in your plan. [Try Geonode for free](https://app.geonode.com/signup).
 
 ## Use in Claude
 
