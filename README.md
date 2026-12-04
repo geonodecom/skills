@@ -2,13 +2,14 @@
 
 # Geonode Skills: Web Scraping for AI Agents
 
-Three skills that teach your agent how to get useful web data with Geonode.
+Four skills that teach your agent how to get useful web data with Geonode.
 
 | Skill | What it does | Try asking |
 | --- | --- | --- |
 | [scrape-page](skills/scrape-page/SKILL.md) | Saves a web page as clean Markdown. | “Save this article as Markdown with its source URL.” |
 | [extract-dataset](skills/extract-dataset/SKILL.md) | Turns pages into a CSV or JSON dataset. | “Extract names, prices and currencies from these product URLs.” |
 | [research-web](skills/research-web/SKILL.md) | Answers a question using web sources. | “Compare these products’ pricing and shipping, with citations.” |
+| [geonode-overview](skills/geonode-overview/SKILL.md) | Explains what Geonode does, how sign-in, the free plan and the monthly cap work. | “What can Geonode do?” |
 
 ## What is inside
 
@@ -16,7 +17,7 @@ The skills are plain Markdown files. They work in any agent that reads `SKILL.md
 
 For Claude Code, this repository is also a plugin named `geonode`. It installs:
 
-- the three skills above;
+- the four skills above;
 - one remote MCP server, `geonode`, at `https://mcp.geonode.com/mcp`, the hosted Geonode MCP Server.
 
 The plugin runs no local code: no scripts, hooks or packages.
@@ -28,7 +29,7 @@ The plugin runs no local code: no scripts, hooks or packages.
 /plugin install geonode@geonode
 ```
 
-Open a new session, run `/mcp`, select `plugin:geonode:geonode` and choose **Authenticate** to sign in with your Geonode account. The server shows as connected before you sign in, but only limited anonymous extraction works until you do. Then ask in plain words, or use `/geonode:scrape-page`, `/geonode:extract-dataset` or `/geonode:research-web`. Include the URL or question in your request.
+Open a new session, run `/mcp`, select `plugin:geonode:geonode` and choose **Authenticate** to sign in with your Geonode account. The server shows as connected before you sign in, but only limited anonymous extraction works until you do. Then ask in plain words, or use `/geonode:scrape-page`, `/geonode:extract-dataset`, `/geonode:research-web` or `/geonode:geonode-overview`. Include the URL or question in your request.
 
 Sign in to use search and the other operations included in your plan. [Try Geonode for free](https://app.geonode.com/signup).
 
@@ -47,9 +48,9 @@ mkdir -p "$HOME/.agents/skills"
 cp -Rn skills/* "$HOME/.agents/skills/"
 ```
 
-Open a new session and invoke `$scrape-page`, `$extract-dataset` or `$research-web`. Connect Geonode through an existing [Geonode MCP connection](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview) or the [Geonode CLI](https://github.com/geonodecom/cli); there is no additional runtime to install.
+Open a new session and invoke `$scrape-page`, `$extract-dataset`, `$research-web` or `$geonode-overview`. Connect Geonode through an existing [Geonode MCP connection](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview) or the [Geonode CLI](https://github.com/geonodecom/cli); there is no additional runtime to install.
 
-If you installed the earlier `geonode-web-data` skill, remove that old installed folder once you switch to these three.
+If you installed the earlier `geonode-web-data` skill, remove that old installed folder once you switch to these four.
 
 ## What is sent and where
 
