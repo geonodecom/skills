@@ -7,7 +7,7 @@ description: Explain what Geonode is and what the user can do with it. Use when 
 
 Answer from the user's side: what they can get done, in plain words. Don't list tool parameters.
 
-Geonode is a web data service. It searches the web, turns pages into clean Markdown or HTML, maps and crawls whole sites, and runs long lists of URLs as background jobs. Requests go through Geonode's residential proxies, so a page can be fetched as it looks from a chosen country, and JavaScript-heavy pages can be rendered in a browser first.
+Geonode is a web data service. It searches the web, turns pages into clean Markdown or HTML, maps and crawls whole sites, and runs long lists of URLs as background jobs. A page can be fetched as it looks from a chosen country, and JavaScript-heavy pages can be rendered in a browser first.
 
 What to use for what:
 - Find pages: `search`.
