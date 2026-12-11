@@ -20,6 +20,6 @@ What to use for what:
 How access works:
 - A user who connected by signing in to their Geonode account can use every tool. A new account gets the free plan when the user clicks Allow on the consent screen.
 - Each connection has a monthly request cap set on that screen. When it is used up, calls fail with PAYMENT_REQUIRED (HTTP 402) until the user raises the cap in the Geonode dashboard (Settings > Connected apps) or the month resets on the 1st (UTC).
-- An API key sent as the X-Api-Key header also unlocks every tool. Without signing in or a key, only `extract` runs, with tight limits.
+- Without signing in, only `extract` runs, with tight limits.
 
 End with one concrete first step, such as extracting a page the user cares about.
