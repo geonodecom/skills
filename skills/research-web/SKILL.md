@@ -11,7 +11,7 @@ Answer the user's question with evidence from pages you actually read.
 
 Use supplied URLs first. If discovery is needed, use an available search tool or authenticated Geonode search. Prefer primary sources and check dates for claims that can change. Anonymous Geonode MCP provides extraction, not search; if discovery is unavailable, ask for URLs or explain the limited scope.
 
-Read selected pages through the user's Geonode MCP connection, inspecting tool schemas as needed. Call `extract` with `{"extract_request": {"url": "https://example.com", "formats": ["markdown"]}}`; without `formats` it returns only HTML. If no connection is configured, ask the user to connect Geonode: in Claude Code, run `/mcp`, select `geonode` and choose **Authenticate**. Check for tool errors and unusable page content before treating a source as evidence.
+Read selected pages through the user's Geonode MCP connection, inspecting tool schemas as needed. Call `extract` with `{"extract_request": {"url": "<page URL>", "formats": ["markdown"]}}`; without `formats` it returns only HTML. If no connection is configured, ask the user to connect the Geonode server and sign in. Check for tool errors and unusable page content before treating a source as evidence.
 
 ## Build the answer
 

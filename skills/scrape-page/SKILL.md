@@ -9,7 +9,7 @@ Turn the requested URL into a readable Markdown file with its source URL.
 
 ## Fetch
 
-Use the user's existing Geonode MCP connection. Inspect the available `extract` tool schema and use synchronous extraction for a single page. Call it as `extract` with `{"extract_request": {"url": "https://example.com", "formats": ["markdown"]}}`: the request is an object nested under `extract_request`, not a top-level `url` and not a JSON string. `formats` is a list; without it the tool returns only HTML, and a `format` key is ignored. Content is under `data.markdown`. Check the tool's error indicator and returned content. If no connection is configured, ask the user to connect Geonode: in Claude Code, run `/mcp`, select `geonode` and choose **Authenticate**.
+Use the user's existing Geonode MCP connection. Inspect the available `extract` tool schema and use synchronous extraction for a single page. Call it as `extract` with `{"extract_request": {"url": "<page URL>", "formats": ["markdown"]}}`: the request is an object nested under `extract_request`, not a top-level `url` and not a JSON string. `formats` is a list; without it the tool returns only HTML, and a `format` key is ignored. Content is in the `markdown` field under `data`. Check the tool's error indicator and returned content. If no connection is configured, ask the user to connect the Geonode server and sign in.
 
 ## Check and deliver
 

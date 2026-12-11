@@ -24,7 +24,7 @@ The plugin runs no local code: no scripts, hooks or packages.
 
 ## Install in Claude Code
 
-```sh
+```
 /plugin marketplace add geonodecom/skills
 /plugin install geonode@geonode
 ```
@@ -39,16 +39,9 @@ The same server works in Claude as a custom connector. Add a connector with the 
 
 ## Install in Codex
 
-Clone this repository and copy the skills into your Codex skills directory. These commands leave existing files in place; move an older copy aside before installing an update.
+Copy the folders inside `skills` from this repository into `.agents/skills` in your home folder. If you already have an older copy there, move it aside first.
 
-```sh
-git clone https://github.com/geonodecom/skills.git geonode-skills
-cd geonode-skills
-mkdir -p "$HOME/.agents/skills"
-cp -Rn skills/* "$HOME/.agents/skills/"
-```
-
-Open a new session and invoke `$scrape-page`, `$extract-dataset`, `$research-web` or `$geonode-overview`. Connect Geonode through an existing [Geonode MCP connection](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview) or the [Geonode CLI](https://github.com/geonodecom/cli); there is no additional runtime to install.
+Open a new session and invoke a skill by name: `scrape-page`, `extract-dataset`, `research-web` or `geonode-overview`. Connect Geonode through an existing [Geonode MCP connection](https://docs.geonode.com/docs/scraper-api/guides/mcp/00_overview) or the [Geonode CLI](https://github.com/geonodecom/cli); there is no additional runtime to install.
 
 If you installed the earlier `geonode-web-data` skill, remove that old installed folder once you switch to these four.
 
@@ -61,3 +54,7 @@ Your agent does the field extraction, summaries and research reasoning using the
 See the [Geonode privacy policy](https://geonode.com/privacy-policy). Questions: [contact Geonode](https://geonode.com/contact).
 
 [API documentation](https://docs.geonode.com/docs/scraper-api) · [Support](https://geonode.com/contact) · [MIT license](LICENSE)
+
+## Artwork credits
+
+The Geonode logo is a Geonode brand asset. Platform marks identify the integration; they do not imply endorsement. Python, TypeScript, LangChain, n8n and Zapier marks: [SVG Logos](https://github.com/gilbarbara/logos), CC0-1.0. Make, CrewAI and MCP marks: [Lobe Icons](https://github.com/lobehub/lobe-icons), MIT, [license](assets/LOBE-ICONS-LICENSE.md). Original vector paths and colours retained. Banner layout and copy by Geonode.
